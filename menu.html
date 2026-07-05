@@ -1,0 +1,228 @@
+<!DOCTYPE HTML>
+<!--
+	Editorial by HTML5 UP
+	html5up.net | @ajlkn
+	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
+-->
+<html>
+	<head>
+		<title>Captain's Kitchen Menu</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<link rel="stylesheet" href="assets/css/main.css" />
+	</head>
+	<body class="is-preload">
+
+		<!-- Wrapper -->
+			<div id="wrapper">
+
+				<!-- Main -->
+					<div id="main">
+						<div class="inner">
+
+							<!-- Header -->
+								<header id="header">
+									<h2><strong>Captain's Kitchen and Lounge</strong></h2>
+									<ul class="icons">
+										<li><a href="https://twitter.com/Francisdev10" class="icon brands fa-twitter"><span class="label">Twitter</span></a></li>
+										<li><a href="https://web.facebook.com/profile.php?id=61582047929613" class="icon brands fa-facebook-f"><span class="label">Facebook</span></a></li>
+										<li><a href="https://wa.me/2349134458098" class="icon brands fa-whatsapp"><span class="label">Whatsapp</span></a></li>
+										<li><a href="mailto:frannjoku200@gmail.com" class="icon brands fa-medium-m"><span class="label">Email</span></a></li>
+									</ul>
+									</ul>
+								</header>
+
+							<!-- Content -->
+								<section>
+									<header class="main">
+										<h1>Food Menu and Ordering</h1>
+									</header>
+
+									<span class="image main"><img src="images/0.png" alt="" /></span>
+
+									<div class="row gtr-200">
+										<div class="col-6 col-12-medium">
+											<!-- Image -->
+											<h3>Our Menu</h3>
+											<span class="image fit"><img src="images/abraham-owunna-K5HSd7U8tRo-unsplash.jpg" alt="" /></span>
+											<div class="box alt">
+												<div class="row gtr-50 gtr-uniform">
+													<span class="image fit"><img src="images/inna-safa-LxVuLUx68dU-unsplash.jpg" alt="" /></span>
+													<span class="image fit"><img src="images/keesha-s-kitchen-PqG32DYCTM8-unsplash.jpg" alt="" /></span>
+													<span class="image fit"><img src="images/femoree-kn_ANxnwCQ0-unsplash.jpg" alt="" /></span>
+													<span class="image fit"><img src="images/chibuzo-nwaneri-icciS_O3Gkk-unsplash.jpg" alt="" /></span>
+													<span class="image fit"><img src="images/emmanuel-ben-paul-z_UsTVm9GXQ-unsplash.jpg" alt="" /></span>
+													<span class="image fit"><img src="images/keesha-s-kitchen-Yn065HfaXnE-unsplash.jpg" alt="" /></span>
+												</div>
+											</div>
+										</div>
+										<div class="col-6 col-12-medium">
+											<div class="col-6 col-12-small">
+												<h2>You can order</h2>
+												<p>Order online for pickup or delivery. We will confirm your delivery within 30 minutes.</p>
+
+												<form method="post" data-netlify="true" name="order-form" action="thankyou.html">
+													<!-- Required for Netlify -->
+                                                    <input type="hidden" name="form-name" value="order-form" />
+
+													<div class="row gtr-uniform">
+														<!-- Customer info -->
+														<div class="col-6 col-12-x-small">
+															<label for="order-name">Full Name</label>
+															<input type="text" name="name" id="order-name" placeholder="Francis Njoku"/>
+														</div>
+														<div class="col-6 col-12-x-small">
+															<label for="order-phone">Phone Number</label>
+															<input type="tel" name="phone" id="order-phone" placeholder="+234 913 445 8098"/>
+														</div>
+														<div class="col-6 col-12-x-small">
+															<label for="order-email">Email</label>
+															<input type="email" name="email" id="order-email" placeholder="frannjoku200@gmail.com"/>
+														</div>
+
+														<!-- Order Type-->
+														<div class="col-6 col-12-small">
+															<label for="order-type">Order Type</label>
+															<select id="order_type" name="order_type" required>
+																<option value="" selected disabled>- Select -</option>
+																<option value="pickup">Pickup</option>
+																<option value="delivery">Delivery</option>
+															</select>
+													    </div>
+														<div class="col-6 col-12-small">
+															<label for="pickup-time">Pickup/Delivery</label>
+															<input type="time" name="pickup_time" id="pickup-time" required/>
+														</div>
+
+														<!-- Delivery Address (shown only if delivery selected) -->
+														<div class="col-12" id="address-field" style="display: none;">
+															<label for="delivery-address">Delivery Address</label>
+															<textarea name="delivery_address" id="delivery-address" rows="2" placeholder="street address"></textarea>
+														</div>
+
+														<!-- Menu Items - Appetizers -->
+														<div class="col-12">
+															<h3>Drinks</h3>
+															<div class="row">
+																<div class="col-6">
+																	<input type="checkbox" id="zobo" name="menu_items[]" value="Zobo - #1000"/>
+																	<label for="zobo">Zobo - #1000</label> 
+																</div>
+																<div class="col-6">
+																	<input type="checkbox" id="chapman" name="menu_items[]" value="Chapman - #1000"/>
+																	<label for="chapman">Chapman - #1000</label> 
+																</div>
+																<div class="col-6">
+																	<input type="checkbox" id="water" name="menu_items[]" value="Bottled water - #500"/>
+																	<label for="water">Bottled water - #500</label> 
+																</div>
+															</div>
+														</div>
+														<div class="col-12">
+															<input type="checkbox" id="order-signup" name="email-signup" value="yes"/>
+															<label for="order-signup">Sign me up for exclusive offers and restaurant updates</label>
+														</div> 
+
+														<!-- Submit Button-->
+														<div class="col-12">
+														    <ul class="actions" id="love">
+													            <li><input type="submit" value="Send Message" class="primary" /></li>
+													            <li><input type="reset" value="Reset" /></li>
+												            </ul>            																	
+														</div>
+																
+													</div>
+												</form>
+											</div>
+														
+											<!-- Break -->
+														
+											<div class="col-12">
+												<textarea name="message" id="message" placeholder="Enter your message" rows="6"></textarea>
+											</div>
+											<!-- Break -->
+
+										</div>
+										
+									</div>
+									<div class="row">
+										<div class="col-6 col-12-small">
+
+											<h4>Our Menu and their Prices</h4>
+											<ul>
+												<li>Jollof Rice and Chicken - #1000</li>
+												<li>Roasted Chicken - #15000</li>
+												<li>Burger - #300</li>
+												<li>Soup and Swallow - #5000</li>
+												<li>Fried Rice and Chicken - #10000</li>
+												<li>Puff-puff - #1000</li>
+											</ul>
+
+											<h4>Drinks</h4>
+											<ul class="alt">
+												<li>Fanta - #500</li>
+												<li>Bottled water - #200</li>
+												<li>Zobo - #400</li>
+											</ul>
+
+										</div>
+									</div>
+								</section>
+
+						</div>
+					</div>
+
+				<!-- Sidebar -->
+				<div id="sidebar">
+					<div class="inner">
+
+						<!-- Search -->
+						<section id="search" class="alt">
+							<form id="searchform">
+								<input type="text" id="query" placeholder="Search" />
+								<button type="button" id="btn" >Search</button>
+							</form>
+						</section>
+
+						<!-- Menu -->
+						<nav id="menu">
+							<header class="major">
+								<h2>Menu</h2>
+							</header>
+							<ul>
+								<li><a href="index.html">Homepage</a></li>
+								<li><a href="menu.html">Menu</a></li>
+								<li><a href="reservation.html">Reservation</a></li>
+							</ul>
+						<section>
+							<header class="major">
+								<h2>Get in touch</h2>
+							</header>
+							<p>.</p>
+							<ul class="contact">
+								<li class="icon solid fa-envelope"><a href="mailto:frannjoku200@gmail.com">captain'skitchen@gmail.com</a></li>
+								<li class="icon solid fa-phone">09134458098</li>
+								<li class="icon solid fa-home">Lord's Chosen Street,<br />
+								Port-Harcourt</li>
+							</ul>
+						</section>
+
+						<!-- Footer -->
+						<footer id="footer">
+							<p class="copyright">&copy; RESTAURANT WEBSITE<a href="https://unsplash.com">Unsplash</a>. WEB DESIGN: <a href="https://html5up.net">FRANCISDEV</a>.</p>
+						</footer>
+
+					</div>
+				</div>
+
+			</div>
+
+		<!-- Scripts -->
+			<script src="assets/js/jquery.min.js"></script>
+			<script src="assets/js/browser.min.js"></script>
+			<script src="assets/js/breakpoints.min.js"></script>
+			<script src="assets/js/util.js"></script>
+			<script src="assets/js/main.js"></script>
+
+	</body>
+</html>
